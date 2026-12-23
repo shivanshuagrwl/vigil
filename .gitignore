@@ -1,0 +1,11 @@
+# local secrets and build output
+secrets.h
+wifi.txt
+.env
+.dev.vars
+build/
+*.bin
+*.elf
+node_modules/
+.wrangler/
+*.zip
