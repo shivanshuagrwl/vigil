@@ -98,3 +98,6 @@ Set `RELAY_HOST` and `RELAY_KEY`, and set `LOCAL_WEB` to 0 to save memory. The c
 ## Licence
 
 MIT. The bundled QR library, [quirc](https://github.com/dlbeer/quirc) by Daniel Beer, is under the ISC licence.
+
+## Developed by Shivanshu Agarwal.
+
